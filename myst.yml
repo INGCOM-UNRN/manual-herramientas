@@ -45,7 +45,7 @@ project:
         - file: evaluacion/index.md
         - file: evaluacion/dredd.md
         - file: evaluacion/weyl.md
-        - file: evaluacion/cyberdeck.md
+        - file: evaluacion/hardline.md
         - file: evaluacion/meet_tools.md
         - file: evaluacion/slide_tools.md
         - file: evaluacion/gestion.md

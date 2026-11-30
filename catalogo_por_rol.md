@@ -55,7 +55,7 @@ Los perfiles son categorías de aprovisionamiento, no permisos exclusivos. `moth
 | :--- | :--- | :--- |
 | [ripley](https://github.com/INGCOM-UNRN-P1/ripley) | Orquesta verificaciones pedagógicas para proyectos C. | cli |
 | [weyl](https://github.com/INGCOM-UNRN-P1/weyl) | Compara código C con la solución modelo función por función y mide similitud sobre el AST. | cli |
-| [dredd](https://github.com/INGCOM-UNRN-P1/dredd) | Orquesta la evaluación de entregas y el seguimiento de cohortes. | cli |
+| [dredd](https://github.com/INGCOM-UNRN/dredd) | Orquesta la evaluación de entregas y el seguimiento de cohortes. | cli |
 | [uatu-tools](https://github.com/INGCOM-UNRN-P1/uatu-tools) | Administración y auditoría de exámenes con uatu. | cli |
 | [deckard](https://github.com/INGCOM-UNRN/deckard) | Curaduría y composición de guías de ejercicios. | cli |
 | [alucarD](https://github.com/INGCOM-UNRN/alucarD) | Genera exámenes y variantes imprimibles. | cli |
@@ -80,7 +80,7 @@ Los perfiles son categorías de aprovisionamiento, no permisos exclusivos. `moth
 | [cast-tools-common](https://github.com/martinvilu/cast-tools-common) | Biblioteca compartida por las herramientas de transmisión. | biblioteca |
 | [uatu](https://github.com/INGCOM-UNRN-P1/uatu) | Extensión de VS Code para registrar evidencia verificable en exámenes. | extension-vscode |
 | [uatu-demo](https://github.com/INGCOM-UNRN-P1/uatu-demo) | Ejemplo de examen supervisado con uatu. | ejemplo |
-| `cyberdeck` | Aplicación Android de periféricos para hardboiled; el manifiesto aún la clasifica como especificación. | especificacion; **especificacion** |
+| [hardline](https://github.com/INGCOM-UNRN-P1/hardline) | Aplicación Android de periféricos para hardboiled; el manifiesto aún la clasifica como especificación. | especificacion; **especificacion** |
 
 ## Análisis y diagnóstico (`analisis`)
 
@@ -122,4 +122,4 @@ Los perfiles son categorías de aprovisionamiento, no permisos exclusivos. `moth
 
 `puppetmaster` figura en el manifiesto como proyecto Android **ajeno**, sin perfil asignado: [repositorio](https://github.com/martinvilu/puppetmaster).
 
-El estado indicado procede del manifiesto local de `p1-tools`. Cyberdeck tiene una aplicación Android documentada en su repositorio local, aunque el manifiesto todavía la clasifica como especificación.
+El estado indicado procede del manifiesto local de `p1-tools`. Hardline tiene una aplicación Android documentada en su repositorio local, aunque el manifiesto todavía la clasifica como especificación.

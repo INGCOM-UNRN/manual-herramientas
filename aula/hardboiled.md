@@ -961,7 +961,7 @@ opciones:
   --trace-limit N       máximo de instrucciones en la traza (1000000)
   --realtime            con --headless, respetar clock_hz de la placa (por defecto corre sin
                         pausas)
-  --remote              conectar sensores de cyberdeck por LAN
+  --remote              conectar sensores de hardline por LAN
   --remote-host REMOTE_HOST
                         interfaz del puente móvil
   --remote-port REMOTE_PORT
@@ -1167,7 +1167,7 @@ opciones:
   --trace-limit N       máximo de instrucciones en la traza (1000000)
   --realtime            con --headless, respetar clock_hz de la placa (por defecto corre sin
                         pausas)
-  --remote              conectar sensores de cyberdeck por LAN
+  --remote              conectar sensores de hardline por LAN
   --remote-host REMOTE_HOST
                         interfaz del puente móvil
   --remote-port REMOTE_PORT

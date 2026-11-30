@@ -12,7 +12,7 @@ Cada página sale de dos fuentes que mantiene cada herramienta:
 Requiere los repositorios clonados junto a este (`--raiz`, por defecto la carpeta padre)
 con su entorno creado (`uv sync`). Las páginas que no salen de un repositorio con README
 (gestion, el catálogo, los índices y el ciclo docente). Un repositorio sin CLI
-(cyberdeck, p1-tools) sale sólo del README se escriben a mano.
+(hardline, p1-tools) sale sólo del README se escriben a mano.
 
 Uso:
     scripts/generar_paginas.py actualizar [--raiz DIR] [PAGINA ...]
@@ -48,7 +48,7 @@ PAGINAS = {
     "autoria/corbel.md": "corbel",
     "evaluacion/dredd.md": "dredd",
     "evaluacion/weyl.md": "weyl",
-    "evaluacion/cyberdeck.md": "cyberdeck",
+    "evaluacion/hardline.md": "hardline",
     "evaluacion/p1_tools.md": "p1-tools",
     "evaluacion/meet_tools.md": "meet-tools",
     "evaluacion/slide_tools.md": "slide-tools",
@@ -291,7 +291,7 @@ def _remoto(repo: Path) -> str:
     try:
         return git(repo, "remote", "get-url", "origin").removesuffix(".git")
     except subprocess.CalledProcessError:
-        return ""  # sin publicar todavía (cyberdeck)
+        return ""  # sin publicar todavía (hardline)
 
 
 def pagina(ruta: str, raiz: Path, repos: dict[str, dict]) -> str:

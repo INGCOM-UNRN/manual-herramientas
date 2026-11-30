@@ -1,11 +1,11 @@
 ---
-title: "cyberdeck"
+title: "hardline"
 ---
 
-<!-- Generado por scripts/generar_paginas.py desde cyberdeck@2da80d4: no editar a mano. -->
+<!-- Generado por scripts/generar_paginas.py desde hardline@2da80d4: no editar a mano. -->
 
-(manual-cyberdeck)=
-# cyberdeck
+(manual-hardline)=
+# hardline
 
 Aplicación Android de periféricos para `hardboiled` (ola 40). Kotlin, Compose
 Material 3, Android 8+ (API 26), WebSocket OkHttp y descubrimiento DNS-SD nativo.
@@ -26,7 +26,7 @@ También se genera el APK en CI como artefacto descargable.
 ## Usar en clase
 
 Iniciá `hardboiled run programa.c --board placa.toml --remote` en la computadora.
-La placa debe tener un ADC de tres canales o más. Abrí Cyberdeck en el teléfono:
+La placa debe tener un ADC de tres canales o más. Abrí Hardline en el teléfono:
 
 1. **Buscar en Wi-Fi** encuentra la IP/puerto por mDNS; ingresá el PIN de seis dígitos.
 2. **Escanear QR** completa IP/puerto/PIN desde el QR mostrado en la terminal.
@@ -44,9 +44,9 @@ al salir se desconecta y borra el PIN de memoria. Durante una pérdida temporal 
 Wi-Fi se reintenta con token efímero y espera exponencial hasta 30 segundos.
 No se guardan credenciales ni se envían muestras antes de autenticar y negociar.
 
-El contrato del módulo se documenta en `docs/hardboiled.md`. Las especificaciones
-`android-spec.md` y `companion/spec.md` describen la evolución general del producto;
+El contrato del módulo se documenta en [`docs/hardboiled.md`](https://github.com/INGCOM-UNRN-P1/hardline/blob/main/docs/hardboiled.md). Las especificaciones
+[`android-spec.md`](https://github.com/INGCOM-UNRN-P1/hardline/blob/main/android-spec.md) y [`companion/spec.md`](https://github.com/INGCOM-UNRN-P1/hardline/blob/main/companion/spec.md) describen la evolución general del producto;
 los perfiles Meet/Slides, UDP broadcast y el companion de escritorio no forman
 parte de esta implementación.
 
-Generado desde `cyberdeck@2da80d4`.
+Generado desde `hardline@2da80d4`.

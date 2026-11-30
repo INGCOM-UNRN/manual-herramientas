@@ -7,7 +7,7 @@ title: "dredd"
 (manual-dredd)=
 # dredd
 
-Repositorio: [github.com/INGCOM-UNRN-P1/dredd](https://github.com/INGCOM-UNRN-P1/dredd).
+Repositorio: [github.com/INGCOM-UNRN/dredd](https://github.com/INGCOM-UNRN/dredd).
 
 Orquestador docente de evaluación masiva, autograding multicanal y gestión de entregas en C (compatible con **GitHub Classroom** y **Moodle**).
 
@@ -1762,4 +1762,4 @@ La ayuda que muestra cada comando (`--help`), tal como la imprime la versión do
 ```
 :::
 
-Generado desde [`dredd@f27c116`](https://github.com/INGCOM-UNRN-P1/dredd/tree/f27c116).
+Generado desde [`dredd@f27c116`](https://github.com/INGCOM-UNRN/dredd/tree/f27c116).
